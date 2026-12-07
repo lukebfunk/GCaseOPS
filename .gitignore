@@ -1,0 +1,17 @@
+.DS_Store
+._.DS_Store
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+venv/
+ops_lasagna.egg-info/
+
+notebooks/
+example/
+example_notebooks/.ipynb_checkpoints/
+
+# pyenv
+.python-version
+
