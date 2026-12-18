@@ -130,7 +130,7 @@ The following experiments are available:
 
 Both `well` and `tile` can be set to `all` to download the full dataset. Figures 3 & 4 in the Nature Protocols manuscript were made using data from experiment C; functions for reproducing these figures are available [here](https://github.com/feldman4/NatureProtocols/tree/master/ops/paper).
 
-## Preparing data from the FV3000
+## Preparing data from an Olympus FV3000
 
 Create a csv file with the following format to match "group" names to well identities when acquiring data with a vanilla MATL set-up:
 
