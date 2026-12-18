@@ -1,6 +1,6 @@
 ## Optical Pooled Screens
 
-This is a repository for OPS analysis specifically designed for the GCase optical pooled screen in SH-SY5Y cells performed at Cajal Therapeutics, with application-specific functions, image features, etc. This is a modified version of the OPS repository associated with the [Nature Protocols paper](https://pubmed.ncbi.nlm.nih.gov/35022620/) found [here](https://github.com/feldman4/OpticalPooledScreens). 
+This is a repository for OPS analysis specifically designed for the GCase optical pooled screen in SH-SY5Y cells performed at Cajal Therapeutics, with application-specific functions, image features, etc. This is a modified version of the [OPS repository](https://github.com/feldman4/OpticalPooledScreens) associated with the prior [Nature Protocols paper](https://pubmed.ncbi.nlm.nih.gov/35022620/). 
 
 For new projects, it is recommended to reference the Nature Protocols paper and associated resources. Also see [brieflow](https://github.com/cheeseman-lab/brieflow).
 
